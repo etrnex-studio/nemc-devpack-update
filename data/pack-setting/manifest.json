@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "source": "pack-setting",
+  "updated_at": "2026-12-13T09:30:33Z",
+  "latest_sha256": "e5864d7dac52c46e93ceed8ed2b5066d4d43257d046371297c791082367b45e6",
+  "latest_path": "data/pack-setting/latest.json",
+  "modpc_path": "data/modpc/channels.json",
+  "entity_count": 254,
+  "channels": {
+    "PCLauncher": "PCLauncher",
+    "PCLauncher_x64": "PCLauncher_x64",
+    "PcCpp": "PCLauncher",
+    "beta": "3.5.0.86969",
+    "beta_haldra_x64": "3.10.0.436581",
+    "beta_x64": "3.8.0.274326",
+    "stable": "3.4.0.62714",
+    "stable_haldra_x64": "3.9.0.401155",
+    "stable_new": "3.5.0.97975",
+    "stable_new_haldra_x64": "3.10.0.467018",
+    "stable_new_x64": "3.8.0.291644",
+    "stable_x64": "3.8.0.313229",
+    "test": "1.23.0.138250"
+  },
+  "history": [
+    {
+      "sha256": "e5864d7dac52c46e93ceed8ed2b5066d4d43257d046371297c791082367b45e6",
+      "path": "data/pack-setting/history/2026-12-13T09-30Z-e5864d7d.json",
+      "created_at": "2026-12-13T09:30:33Z"
+    }
+  ]
+}

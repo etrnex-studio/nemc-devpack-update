@@ -1,0 +1,1287 @@
+{
+  "PCLauncher": "PCLauncher",
+  "PCLauncher_x64": "PCLauncher_x64",
+  "PcCpp": "PCLauncher",
+  "beta": "3.5.0.86969",
+  "beta_haldra_x64": "3.10.0.436581",
+  "beta_x64": "3.8.0.274326",
+  "entities": {
+    "1.23.0.126258": {
+      "md5": "627e38a3fc65a00aac73602cbe63e212",
+      "size": 879664884,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20210420_1.23.1.23.0.126258_full_patch/patch.json"
+    },
+    "1.23.0.126306": {
+      "md5": "847534f55cb6f404741b43f2ecc509e2",
+      "size": 879797467,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20210420_1.23.1.23.0.126306_full_patch/patch.json"
+    },
+    "1.23.0.126441": {
+      "md5": "6d65ec2f0ac11afbd67606db2aaa70f4",
+      "size": 884284803,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20210420_1.23.1.23.0.126441_full_patch/patch.json"
+    },
+    "1.23.0.126556": {
+      "md5": "9c0f2caad5997d2b2afd13eeaeaabc1a",
+      "size": 1042638006,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20210420_1.23.1.23.0.126556_full_patch/patch.json"
+    },
+    "1.23.0.126949": {
+      "md5": "731b1a7dc3c2800274a6fae576837256",
+      "size": 1042594315,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20210420_1.23.1.23.0.126949_full_patch/patch.json"
+    },
+    "1.23.0.127143": {
+      "md5": "40a890c0a4637e18e3de2cfde806c445",
+      "size": 1042482489,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20210420_1.23.1.23.0.127143_full_patch/patch.json"
+    },
+    "1.23.0.127245": {
+      "md5": "faf02ca13cbc0868ea8126b2b7172b3d",
+      "size": 1042706312,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20210420_1.23.1.23.0.127245_full_patch/patch.json"
+    },
+    "1.23.0.127310": {
+      "md5": "5380140b385e32fc3afadfb75a6a4203",
+      "size": 1042674034,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20210420_1.23.1.23.0.127310_full_patch/patch.json"
+    },
+    "1.23.0.128333": {
+      "md5": "ed7d09bbf4f06075f822a23fa5de3a87",
+      "size": 1147084008,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_modpc_1.23.1.23.0.128333_full_patch/patch.json"
+    },
+    "1.23.0.128449": {
+      "md5": "7203a4d2dca2dc3291e1ba39c40263a0",
+      "size": 1147127016,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_modpc_1.23.1.23.0.128449_full_patch/patch.json"
+    },
+    "1.23.0.128589": {
+      "md5": "ba9218aaba8165658a1bcb10915f43db",
+      "size": 1147112171,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_modpc_1.23.1.23.0.128589_full_patch/patch.json"
+    },
+    "1.23.0.128677": {
+      "md5": "a40d1fee3e8bea8ea145d46c8ecf1c8b",
+      "size": 1147192834,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_modpc_1.23.1.23.0.128677_full_patch/patch.json"
+    },
+    "1.23.0.128724": {
+      "md5": "5273d163d616c620d4e20e6be8846b36",
+      "size": 1147060734,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_modpc_1.23.1.23.0.128724_full_patch/patch.json"
+    },
+    "1.23.0.128743": {
+      "md5": "c364653d0997998f7c7ba3814ae90b55",
+      "size": 1147044395,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_modpc_1.23.1.23.0.128743_full_patch/patch.json"
+    },
+    "1.23.0.129431": {
+      "md5": "1054b9800dd7cbd9d5cb409f672012e4",
+      "size": 975634163,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_modpc_1.23_2.1.23.0.129431_full_patch/patch.json"
+    },
+    "1.23.0.129522": {
+      "md5": "3b0a1509c8a9a3dd27c4d9e6ba446ac1",
+      "size": 975688435,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_modpc_1.23_2.1.23.0.129522_full_patch/patch.json"
+    },
+    "1.23.0.129592": {
+      "md5": "6d326a6bf58b5d270eeccf60b8a7274b",
+      "size": 975485171,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_modpc_1.23_2.1.23.0.129592_full_patch/patch.json"
+    },
+    "1.23.0.129782": {
+      "md5": "e26be3a04ee7141e63defcfab5159484",
+      "size": 975741437,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_modpc_1.23_2.1.23.0.129782_full_patch/patch.json"
+    },
+    "1.23.0.129846": {
+      "md5": "25fbe939dd9bfeb93be45cd08cb0b9e8",
+      "size": 975660945,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_modpc_1.23_2.1.23.0.129846_full_patch/patch.json"
+    },
+    "1.23.0.129996": {
+      "md5": "d7e3d01899d0f8664e624008ddca6051",
+      "size": 884124998,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_1.23_preset.1.23.0.129996_full_patch/patch.json"
+    },
+    "1.23.0.130400": {
+      "md5": "d66e1241583fd2ef97d80fdcb9273c56",
+      "size": 975914897,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_modpc_1.23_2.1.23.0.130400_full_patch/patch.json"
+    },
+    "1.23.0.130444": {
+      "md5": "5a3425313d54105571309e289019f400",
+      "size": 975734161,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_modpc_1.23_2.1.23.0.130444_full_patch/patch.json"
+    },
+    "1.23.0.130702": {
+      "md5": "92b2fbc10a7552868a8a122dfa970b78",
+      "size": 975880374,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.0.130702_full_patch/patch.json"
+    },
+    "1.23.0.130732": {
+      "md5": "522b0668f539204f396f87db47ed92c7",
+      "size": 976162343,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.0.130732_full_patch/patch.json"
+    },
+    "1.23.0.131992": {
+      "md5": "6158810bcf80e9d2d99aedd4e00f1adb",
+      "size": 791635671,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.0.131992_full_patch/patch.json"
+    },
+    "1.23.0.132016": {
+      "md5": "522531c7662fc1c33d3ce23942fcf7b0",
+      "size": 791707486,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.0.132016_full_patch/patch.json"
+    },
+    "1.23.0.132917": {
+      "md5": "12c0a6bc8145cc4a51dd7d77171d1765",
+      "size": 791797427,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.0.132917_full_patch/patch.json"
+    },
+    "1.23.0.133304": {
+      "md5": "ae989a34fedf6d083347aa2bb9d01460",
+      "size": 780783850,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.0.133304_full_patch/patch.json"
+    },
+    "1.23.0.133647": {
+      "md5": "d3cd7bb17f0f31b1e39ce8c44c508bbd",
+      "size": 780987095,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.0.133647_full_patch/patch.json"
+    },
+    "1.23.0.136696": {
+      "md5": "be1a0d44d3866f32743784949cc540b5",
+      "size": 780961204,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.0.136696_full_patch/patch.json"
+    },
+    "1.23.0.137397": {
+      "md5": "bac9c97ead92a01d273717e26588b445",
+      "size": 781079708,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.0.137397_full_patch/patch.json"
+    },
+    "1.23.0.137484": {
+      "md5": "c7e472332b6f7abfd144ccbd0dfed2f8",
+      "size": 781026120,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.0.137484_full_patch/patch.json"
+    },
+    "1.23.0.137544": {
+      "md5": "241c83f9b90d00025cfc9461699e38a7",
+      "size": 780835819,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.0.137544_full_patch/patch.json"
+    },
+    "1.23.0.137570": {
+      "md5": "0321a367729bcf29f8e7c4cb836a01a1",
+      "size": 781037063,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.0.137570_full_patch/patch.json"
+    },
+    "1.23.0.138250": {
+      "md5": "dc5208d1fe1a95d6664eb6d8eb3d7340",
+      "size": 780994274,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.0.138250_full_patch/patch.json"
+    },
+    "1.23.0.139058": {
+      "md5": "b81eff55f0fcb522050b34e52063433b",
+      "size": 780972088,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.0.139058_full_patch/patch.json"
+    },
+    "1.23.0.140464": {
+      "md5": "d46e4a79768f383d881b4bfc7a11ea5d",
+      "size": 780906660,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.0.140464_full_patch/patch.json"
+    },
+    "1.23.1.128117": {
+      "md5": "dadee50ad5d9e9f83104f7f199e66359",
+      "size": 884195103,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_1.23_preset.1.23.1.128117_full_patch/patch.json"
+    },
+    "1.23.1.128380": {
+      "md5": "d3192907d0cb9cc91310e92bd4478b93",
+      "size": 884187007,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_1.23_preset.1.23.1.128380_full_patch/patch.json"
+    },
+    "1.23.1.128622": {
+      "md5": "659b1f84dddaeaad38b5156b61510636",
+      "size": 884012605,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_1.23_preset.1.23.1.128622_full_patch/patch.json"
+    },
+    "1.23.1.129008": {
+      "md5": "01680fbb361836a7ddc339eb352c2801",
+      "size": 884185789,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_1.23_preset.1.23.1.129008_full_patch/patch.json"
+    },
+    "1.23.1.129087": {
+      "md5": "cd015cd57bed709136b29268ad356eb4",
+      "size": 884103859,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_1.23_preset.1.23.1.129087_full_patch/patch.json"
+    },
+    "1.23.1.129105": {
+      "md5": "ce29c4765a778a7454b01cf0e57fe61f",
+      "size": 883970240,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_1.23_preset.1.23.1.129105_full_patch/patch.json"
+    },
+    "1.23.1.129221": {
+      "md5": "b0828d6bcd681744eb6b293c1ea3c897",
+      "size": 883989567,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_1.23_preset.1.23.1.129221_full_patch/patch.json"
+    },
+    "1.23.1.129280": {
+      "md5": "8aa1a940fc9362250465081bb68d23af",
+      "size": 884187447,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_1.23_preset.1.23.1.129280_full_patch/patch.json"
+    },
+    "1.23.1.129811": {
+      "md5": "979cc30ddc75c43650ef73ce394c89be",
+      "size": 884203988,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_1.23_preset.1.23.1.129811_full_patch/patch.json"
+    },
+    "1.23.1.130039": {
+      "md5": "c73c4286a1cf751127012d00a672d6be",
+      "size": 884166036,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_1.23_preset.1.23.1.130039_full_patch/patch.json"
+    },
+    "1.23.1.130217": {
+      "md5": "fd2376ebe82152415d67962ebdc0f4fb",
+      "size": 884258123,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_1.23_preset.1.23.1.130217_full_patch/patch.json"
+    },
+    "1.23.1.130392": {
+      "md5": "9e40f50879ec44c34212f837ff15e9a8",
+      "size": 884178197,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_1.23_preset.1.23.1.130392_full_patch/patch.json"
+    },
+    "1.23.1.130608": {
+      "md5": "0d581f013723e67dfc75c385106326c1",
+      "size": 975509943,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_modpc_1.23_2.1.23.1.130608_full_patch/patch.json"
+    },
+    "1.23.1.131001": {
+      "md5": "face4bb0d47b39062caf62876a4b008c",
+      "size": 791633349,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.1.131001_full_patch/patch.json"
+    },
+    "1.23.1.131071": {
+      "md5": "ff5b1e69b1488a2d282bf1d43c1aff22",
+      "size": 791459968,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.1.131071_full_patch/patch.json"
+    },
+    "1.23.1.131238": {
+      "md5": "6baa8553cd6ee058326f03869366ca4a",
+      "size": 791681106,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.1.131238_full_patch/patch.json"
+    },
+    "1.23.1.131371": {
+      "md5": "cdea85d7793ff4887a03f17e7df81df4",
+      "size": 873390157,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_1.23_preset.1.23.1.131371_full_patch/patch.json"
+    },
+    "1.23.1.131582": {
+      "md5": "ff6e12d22a21620e553f574b8b1cd673",
+      "size": 791704202,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.1.131582_full_patch/patch.json"
+    },
+    "1.23.1.131655": {
+      "md5": "de3892ad9d8ae07d1656629610c1657c",
+      "size": 791643080,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.1.131655_full_patch/patch.json"
+    },
+    "1.23.1.131669": {
+      "md5": "306157d0d9b18564fb7d09658c10f307",
+      "size": 791498834,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.1.131669_full_patch/patch.json"
+    },
+    "1.23.1.131687": {
+      "md5": "eb7a01eebefa0dfd48baa9f39e287faa",
+      "size": 791675319,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.1.131687_full_patch/patch.json"
+    },
+    "1.23.1.131720": {
+      "md5": "106ef43f2bc242aca6e9d371a4e56cbf",
+      "size": 791674922,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.1.131720_full_patch/patch.json"
+    },
+    "1.23.1.131765": {
+      "md5": "1066f098b3d08227944821b05af17656",
+      "size": 791658975,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.1.131765_full_patch/patch.json"
+    },
+    "1.23.1.131862": {
+      "md5": "20f57902ea781f123e51f1a41afc8471",
+      "size": 791582944,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.1.131862_full_patch/patch.json"
+    },
+    "1.23.1.131957": {
+      "md5": "fa8200b065aa60f33b56fe5f727f9f39",
+      "size": 791832756,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.1.131957_full_patch/patch.json"
+    },
+    "1.23.1.136972": {
+      "md5": "3d38b73db6618ed0b4462478ce71550a",
+      "size": 780843639,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.1.136972_full_patch/patch.json"
+    },
+    "1.23.1.137331": {
+      "md5": "19e433a80b25f5af07f128c87c9e86a4",
+      "size": 780961550,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.1.137331_full_patch/patch.json"
+    },
+    "1.23.1.137451": {
+      "md5": "b7d6ff40e74b34b0c7b26058ed9a103a",
+      "size": 781063458,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.23.1.23.1.137451_full_patch/patch.json"
+    },
+    "1.24.0.137523": {
+      "md5": "52aa1d3870e875357facaa9602b54f10",
+      "size": 812390014,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20210701_1.24.1.24.0.137523_full_patch/patch.json"
+    },
+    "1.24.0.137872": {
+      "md5": "d2f140a8bfdac25326690df95c044535",
+      "size": 708571023,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20210701_1.24.1.24.0.137872_full_patch/patch.json"
+    },
+    "1.24.0.138211": {
+      "md5": "238000141290b5ad56162f1e3c985263",
+      "size": 708748886,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20210701_1.24.1.24.0.138211_full_patch/patch.json"
+    },
+    "1.24.0.138608": {
+      "md5": "e9da489a417e30d049069324238e0ac2",
+      "size": 714958427,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20210701_1.24.1.24.0.138608_full_patch/patch.json"
+    },
+    "1.24.0.140388": {
+      "md5": "cc8f2a9a7e7c96fdc358fb7085210c76",
+      "size": 742001710,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20210701_1.24.1.24.0.140388_full_patch/patch.json"
+    },
+    "1.24.0.141408": {
+      "md5": "a1a2feae7f015b7f1ab858edb1497c2a",
+      "size": 742091185,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.24.1.24.0.141408_full_patch/patch.json"
+    },
+    "1.24.0.141719": {
+      "md5": "d1882aee97f996921ad093edd0f0b3f3",
+      "size": 741849612,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.24.1.24.0.141719_full_patch/patch.json"
+    },
+    "1.24.0.143338": {
+      "md5": "7cb0a223faadce0b6a734d6d80bf9ef5",
+      "size": 742038965,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.24.1.24.0.143338_full_patch/patch.json"
+    },
+    "1.24.0.146252": {
+      "md5": "ada00cc016c44e56e6ffae47cb5905c3",
+      "size": 742281423,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.24.1.24.0.146252_full_patch/patch.json"
+    },
+    "1.25.0.145333": {
+      "md5": "7448d3576700bc27016b612d0e6f528a",
+      "size": 715259575,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20210916_1.25.1.25.0.145333_full_patch/patch.json"
+    },
+    "1.25.0.146869": {
+      "md5": "d2151f87b797bf0ddf8668f0287efd64",
+      "size": 716254691,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.25.1.25.0.146869_full_patch/patch.json"
+    },
+    "1.25.0.147886": {
+      "md5": "04033384909441fe1db6922d89dbb4d8",
+      "size": 716367566,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.25.1.25.0.147886_full_patch/patch.json"
+    },
+    "1.25.0.149378": {
+      "md5": "c83062bc5ffb06b58d9cc093557b0890",
+      "size": 716346694,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.25.1.25.0.149378_full_patch/patch.json"
+    },
+    "1.25.0.151269": {
+      "md5": "c5724fa3e9ad769d7327d2e6aaa8e54f",
+      "size": 716408166,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.25.1.25.0.151269_full_patch/patch.json"
+    },
+    "1.25.0.153344": {
+      "md5": "49ae1e52b8cfc88e11e2666ada4da6a3",
+      "size": 716191681,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_1.25.1.25.0.153344_full_patch/patch.json"
+    },
+    "2.0.0.150983": {
+      "md5": "1d9f980ec1e0a6f61af9fa5d848716dc",
+      "size": 779316534,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20211112_2.0.2.0.0.150983_full_patch/patch.json"
+    },
+    "2.0.0.152924": {
+      "md5": "cbef081f3f9b679557bb9fe315dfe6db",
+      "size": 783154280,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20211112_2.0.2.0.0.152924_full_patch/patch.json"
+    },
+    "2.0.0.154226": {
+      "md5": "a45f414f6fd8d72187a81a5500c3404c",
+      "size": 787597211,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_2.0.2.0.0.154226_full_patch/patch.json"
+    },
+    "2.0.0.155168": {
+      "md5": "b5e28110bf34ac2ed22b2b0e6e083a8e",
+      "size": 787557713,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_2.0.2.0.0.155168_full_patch/patch.json"
+    },
+    "2.0.0.155471": {
+      "md5": "47b3b4ba43b54f0c6191178663cbd1e3",
+      "size": 787654991,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_2.0.2.0.0.155471_full_patch/patch.json"
+    },
+    "2.0.0.156820": {
+      "md5": "2064d481e25a799c015fb4e6e6e45e49",
+      "size": 787560636,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_2.0.2.0.0.156820_full_patch/patch.json"
+    },
+    "2.0.0.158292": {
+      "md5": "5ed3a89c8b6bdfe139afd32975d7418b",
+      "size": 787507707,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_2.0.2.0.0.158292_full_patch/patch.json"
+    },
+    "2.0.0.159516": {
+      "md5": "ea2b7f3277d1f7ab66838929fc201a22",
+      "size": 787598614,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_2.0.2.0.0.159516_full_patch/patch.json"
+    },
+    "2.0.0.161392": {
+      "md5": "dc2d54da714962cb218d56f4fb01693d",
+      "size": 787577488,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.editor_trunk_preset_2.0.2.0.0.161392_full_patch/patch.json"
+    },
+    "2.1.0.159689": {
+      "md5": "641c92907838f17d4d263df6cd6a2a04",
+      "size": 768699963,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20220127_2.1.2.1.0.159689_full_patch/patch.json"
+    },
+    "2.1.0.161337": {
+      "md5": "23d11ddd9a01c98eb48f335d85a40170",
+      "size": 768671566,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20220127_2.1.2.1.0.161337_full_patch/patch.json"
+    },
+    "2.1.0.162251": {
+      "md5": "38e1a83a23bfa1e82702b9fa52061b11",
+      "size": 768680992,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_2.1.2.1.0.162251_full_patch/patch.json"
+    },
+    "2.1.0.162930": {
+      "md5": "a52859a0d50eed48d6b55ccf217979b0",
+      "size": 768689507,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_2.1.2.1.0.162930_full_patch/patch.json"
+    },
+    "2.1.0.163481": {
+      "md5": "534b9d8b49b03bcf1bb89e67dcca4093",
+      "size": 768593997,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_2.1_162930.2.1.0.163481_full_patch/patch.json"
+    },
+    "2.1.0.165565": {
+      "md5": "5db46abf538bda8596159f94099ad62d",
+      "size": 768815352,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.Editor_2.1.2.1.0.165565_full_patch/patch.json"
+    },
+    "2.1.0.51323": {
+      "md5": "e9c33a58f807b5827a733d24cf82af12",
+      "size": 774692869,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.1.2.1.0.51323_full_patch/patch.json"
+    },
+    "2.1.0.63981": {
+      "md5": "bc094a53127615d0e0772d96ef22e3e6",
+      "size": 774626405,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.1.2.1.0.63981_full_patch/patch.json"
+    },
+    "2.10.0.549529": {
+      "md5": "9d078216317c79f894e375dfedd24b87",
+      "size": 1348805404,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20231122_2.10.2.10.0.549529_full_patch/patch.json"
+    },
+    "2.10.0.560545": {
+      "md5": "a39ae3750d692d1f0aa86509e29a7961",
+      "size": 1313879118,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20231122_2.10.2.10.0.560545_full_patch/patch.json"
+    },
+    "2.10.0.573172": {
+      "md5": "5ff796ce91eb34097f275afe20e2e8ed",
+      "size": 1313919748,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20231122_2.10.2.10.0.573172_full_patch/patch.json"
+    },
+    "2.11.0.620297": {
+      "md5": "9543d6a3a8459b20f3856dd56fa51fc6",
+      "size": 1343161070,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20240119_2.11.2.11.0.620297_full_patch/patch.json"
+    },
+    "2.11.0.627357": {
+      "md5": "1895cb13e47cbb4c3a75cf52edd12623",
+      "size": 1343206726,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20240119_2.11.2.11.0.627357_full_patch/patch.json"
+    },
+    "2.11.0.634971": {
+      "md5": "691f058805f5f330a0b1a8b5ab19defa",
+      "size": 1382693782,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20240119_2.11.2.11.0.634971_full_patch/patch.json"
+    },
+    "2.11.0.644339": {
+      "md5": "520f89e26ecbae5825215a25be61848b",
+      "size": 1381972317,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20240119_2.11.2.11.0.644339_full_patch/patch.json"
+    },
+    "2.11.0.657529": {
+      "md5": "c0315376f97e9ce810fa3d56c4ad9680",
+      "size": 1416347749,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20240119_2.11.2.11.0.657529_full_patch/patch.json"
+    },
+    "2.12.0.681719": {
+      "md5": "76cd363c46c54a5fec9e7d782088dbd6",
+      "size": 1507508474,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20240508_2.12.2.12.0.681719_full_patch/patch.json"
+    },
+    "2.12.0.693936": {
+      "md5": "bb998b345527249120aab46fbd0acf71",
+      "size": 1811099642,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20240508_2.12.2.12.0.693936_full_patch/patch.json"
+    },
+    "2.12.0.706070": {
+      "md5": "7579590d37c2ccd1635b8f91b84073c2",
+      "size": 1842700053,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20240508_2.12.2.12.0.706070_full_patch/patch.json"
+    },
+    "2.12.0.723171": {
+      "md5": "77bd7a0fdd4f540ce089d24c962b4979",
+      "size": 1848334325,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20240508_2.12.2.12.0.723171_full_patch/patch.json"
+    },
+    "2.12.0.736759": {
+      "md5": "7a04a1f0b2426643b00c829447596588",
+      "size": 1848226245,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.13.2.12.0.736759_full_patch/patch.json"
+    },
+    "2.12.0.760542": {
+      "md5": "80a81fa523e85085e359a7865fc12575",
+      "size": 1848066493,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.13.2.12.0.760542_full_patch/patch.json"
+    },
+    "2.12.0.772447": {
+      "md5": "1cf93abb023ed80da34dc21e3798b35a",
+      "size": 1848052562,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.13.2.12.0.772447_full_patch/patch.json"
+    },
+    "2.12.0.772495": {
+      "md5": "f869c39f6de7defd5914fcb136832cc8",
+      "size": 1867126174,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_editor_2.13.2.12.0.772495_full_patch/patch.json"
+    },
+    "2.2.0.100427": {
+      "md5": "9f2e1bf547eb39fdabda97bbfbf6e1ec",
+      "size": 977842998,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.2_r11.2.2.0.100427_full_patch/patch.json"
+    },
+    "2.2.0.109541": {
+      "md5": "4980f9b798eb745ad3247ba72839ce8c",
+      "size": 977976953,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.2_r11.2.2.0.109541_full_patch/patch.json"
+    },
+    "2.2.0.118330": {
+      "md5": "aa5bdd871f5cf5d36d7aceef0c184ac3",
+      "size": 977923554,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_20220729_2.2_r11.2.2.0.118330_full_patch/patch.json"
+    },
+    "2.2.0.136861": {
+      "md5": "7b156a270cd2ceb3ab780fe77588e430",
+      "size": 978066869,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.2_r11.2.2.0.136861_full_patch/patch.json"
+    },
+    "2.2.0.63939": {
+      "md5": "364a4034d039cb1c9c87a641245236d6",
+      "size": 962192496,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20220420_2.2.2.2.0.63939_full_patch/patch.json"
+    },
+    "2.2.0.75961": {
+      "md5": "72bc1e5df91aeefc98e7a7467377f7c3",
+      "size": 971759818,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20220420_2.2.2.2.0.75961_full_patch/patch.json"
+    },
+    "2.2.0.84156": {
+      "md5": "ef28c60166d3c4e9b8d2444e19d0dd19",
+      "size": 977774135,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.2_r8.2.2.0.84156_full_patch/patch.json"
+    },
+    "2.2.0.85652": {
+      "md5": "b7656a1e8306af663536e3fab69c7c6e",
+      "size": 977867469,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.2_r10.2.2.0.85652_full_patch/patch.json"
+    },
+    "2.2.0.89041": {
+      "md5": "4da3233d76bbbcea9aaab378243e6081",
+      "size": 977677092,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.2_r11.2.2.0.89041_full_patch/patch.json"
+    },
+    "2.3.0.130230": {
+      "md5": "f83f01b340e05e9c059dfe2ff6277035",
+      "size": 1011409612,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20220711_2.3.2.3.0.130230_full_patch/patch.json"
+    },
+    "2.3.1.132327": {
+      "md5": "11423e888b19e97b8788f49173461c87",
+      "size": 1004554298,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20220711_2.3.2.3.1.132327_full_patch/patch.json"
+    },
+    "2.3.1.139967": {
+      "md5": "513bc782d739668b8a223f2736ee9bb4",
+      "size": 1022798134,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20220711_2.3.2.3.1.139967_full_patch/patch.json"
+    },
+    "2.3.1.150306": {
+      "md5": "051d045c92a077b66c9905a9efbf668a",
+      "size": 1041875167,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.3_r5.2.3.1.150306_full_patch/patch.json"
+    },
+    "2.3.1.161646": {
+      "md5": "96e2db548d431dd61e9cc6d4ac314a63",
+      "size": 1041893429,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.3_r5.2.3.1.161646_full_patch/patch.json"
+    },
+    "2.3.1.178746": {
+      "md5": "7bbbd15e21ef81fee51a14d707508e62",
+      "size": 1042184668,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.3_r5.2.3.1.178746_full_patch/patch.json"
+    },
+    "2.3.1.190423": {
+      "md5": "28998038eb02d455ae2105ccba56fd3e",
+      "size": 1042353355,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.3_r5.2.3.1.190423_full_patch/patch.json"
+    },
+    "2.4.0.186657": {
+      "md5": "8d7d7c2c9de8597cd1f54c4fa6cb6b7b",
+      "size": 1044003984,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20220919_2.4.2.4.0.186657_full_patch/patch.json"
+    },
+    "2.4.0.197007": {
+      "md5": "ce11cba9d5f3998cb0f9b8d9afb9724b",
+      "size": 1044162450,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.4_r4.2.4.0.197007_full_patch/patch.json"
+    },
+    "2.4.0.202520": {
+      "md5": "5e7652677b5a7a79f23a7e71a91df567",
+      "size": 1044177090,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.4_r4.2.4.0.202520_full_patch/patch.json"
+    },
+    "2.4.0.228703": {
+      "md5": "faf7c30270b38c0e6ef53db4ba2ca836",
+      "size": 1045919927,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.4_r4.2.4.0.228703_full_patch/patch.json"
+    },
+    "2.5.0.221337": {
+      "md5": "bde62d5d658691fe9c912db986a57e5c",
+      "size": 1185276135,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20221115_2.5.2.5.0.221337_full_patch/patch.json"
+    },
+    "2.5.0.227017": {
+      "md5": "14eb479825654204c5049149ae64609b",
+      "size": 1228875936,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.5_r3.2.5.0.227017_full_patch/patch.json"
+    },
+    "2.5.0.233315": {
+      "md5": "6621a96550c546a303eee78dfca81dc1",
+      "size": 1230772357,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20221115_2.5.2.5.0.233315_full_patch/patch.json"
+    },
+    "2.5.0.241074": {
+      "md5": "988e8a36eec73f56a47ca3cf9b9d93f7",
+      "size": 1271706020,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.5_r6.2.5.0.241074_full_patch/patch.json"
+    },
+    "2.5.0.251765": {
+      "md5": "6833104590d8f93f249be5fcc793cc34",
+      "size": 1271526170,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.5_r6.2.5.0.251765_full_patch/patch.json"
+    },
+    "2.5.0.275095": {
+      "md5": "32c1d7344514dcf91377a9efed292ae5",
+      "size": 1271461387,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.5_r6.2.5.0.275095_full_patch/patch.json"
+    },
+    "2.5.0.287715": {
+      "md5": "ca92bb9ef04e129ac018c5203b75aa27",
+      "size": 1271530530,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.5_r6.2.5.0.287715_full_patch/patch.json"
+    },
+    "2.5.0.301013": {
+      "md5": "310ece36daca2b909e8f338f65173d26",
+      "size": 1271664240,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.5_r6.2.5.0.301013_full_patch/patch.json"
+    },
+    "2.5.0.313109": {
+      "md5": "90772547ea94f9c1d9823a1436f6fd7d",
+      "size": 1271532809,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.5_r6.2.5.0.313109_full_patch/patch.json"
+    },
+    "2.6.0.306658": {
+      "md5": "55423309e6f0e3993c24b7531a8f8a78",
+      "size": 1292947483,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20221230_2.6.2.6.0.306658_full_patch/patch.json"
+    },
+    "2.6.0.317845": {
+      "md5": "590a50ef1ab3c44ca7dc69b91ef52144",
+      "size": 1291588550,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20221230_2.6.2.6.0.317845_full_patch/patch.json"
+    },
+    "2.6.0.324341": {
+      "md5": "b67c2d10c42388b2ed077fd77f3867d9",
+      "size": 1310491697,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.6_r3.2.6.0.324341_full_patch/patch.json"
+    },
+    "2.6.0.335573": {
+      "md5": "0f0551b11a466f80747da815eb030063",
+      "size": 1311083632,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.6_r4.2.6.0.335573_full_patch/patch.json"
+    },
+    "2.6.0.345077": {
+      "md5": "eb925f81cb2437f1d4614a7d628ced96",
+      "size": 1325626048,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.6_r6.2.6.0.345077_full_patch/patch.json"
+    },
+    "2.6.0.371862": {
+      "md5": "eed1dcfd186670b6cfcb183f5ad43250",
+      "size": 1325887387,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.6_r6.2.6.0.371862_full_patch/patch.json"
+    },
+    "2.7.0.368825": {
+      "md5": "242bf81be2e7fcf5b7109fdc2e6ff9e5",
+      "size": 1154322360,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20230410_2.7.2.7.0.368825_full_patch/patch.json"
+    },
+    "2.7.0.379075": {
+      "md5": "e3ea4b7a96f64d3918c02b616ba3c75b",
+      "size": 1208802161,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20230410_2.7.2.7.0.379075_full_patch/patch.json"
+    },
+    "2.7.0.385965": {
+      "md5": "6a70d47bbc97f0640298587cae964d2e",
+      "size": 1215549919,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.release_20230410_2.7.2.7.0.385965_full_patch/patch.json"
+    },
+    "2.7.0.396052": {
+      "md5": "46586195d79c7c0200174ddc3ad31ab6",
+      "size": 1215880874,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.7_r5.2.7.0.396052_full_patch/patch.json"
+    },
+    "2.7.0.398941": {
+      "md5": "8a7e6bb8652ce089efd942e886bd6b5d",
+      "size": 1219009840,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_2.7_publish_0713.2.7.0.398941_full_patch/patch.json"
+    },
+    "2.8.0.438834": {
+      "md5": "e73cfc40ae612ce7ee389d37de185fd3",
+      "size": 1350682025,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20230628_2.8.2.8.0.438834_full_patch/patch.json"
+    },
+    "2.8.0.451348": {
+      "md5": "7d70b4cb0da6d328620069a10b2496d0",
+      "size": 1328364720,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20230628_2.8.2.8.0.451348_full_patch/patch.json"
+    },
+    "2.8.0.459124": {
+      "md5": "8a95f26ef931ab25c0475e24b950b55c",
+      "size": 1303583171,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20230628_2.8.2.8.0.459124_full_patch/patch.json"
+    },
+    "2.9.0.499299": {
+      "md5": "b4c6cf67427f5a462b9bd57a98d74818",
+      "size": 1318158254,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20230907_2.9.2.9.0.499299_full_patch/patch.json"
+    },
+    "2.9.0.510964": {
+      "md5": "bb6abf22cb7aa11acd26351836582831",
+      "size": 1317898660,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20230907_2.9.2.9.0.510964_full_patch/patch.json"
+    },
+    "2.9.0.518740": {
+      "md5": "904f7ba03df1bce24975424119e5c3b0",
+      "size": 1318305216,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20230907_2.9.2.9.0.518740_full_patch/patch.json"
+    },
+    "3.0.0.754184": {
+      "md5": "67673926eff0d0e0c30477fc803849fa",
+      "size": 1943515869,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20240425_3.0.3.0.0.754184_full_patch/patch.json"
+    },
+    "3.0.0.761220": {
+      "md5": "17050f3a4cafbaa5ae9c8a5237301914",
+      "size": 1943268047,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20240425_3.0_0822.3.0.0.761220_full_patch/patch.json"
+    },
+    "3.0.0.766126": {
+      "md5": "792f835fe63a39fcf824591e87000154",
+      "size": 2082733343,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release_20240425_3.0.3.0.0.766126_full_patch/patch.json"
+    },
+    "3.0.0.772547": {
+      "md5": "2d896c005c2f5a44ab39bd49665a8b11",
+      "size": 2082737008,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_3.0.3.0.0.772547_full_patch/patch.json"
+    },
+    "3.0.0.772623": {
+      "md5": "07f341d1af22958b14b94cd2e15b0490",
+      "size": 2101607453,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_editor_3.0.3.0.0.772623_full_patch/patch.json"
+    },
+    "3.0.0.802754": {
+      "md5": "39876a4178d798e6a2329ac3334c6f63",
+      "size": 2082965429,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_3.0.3.0.0.802754_full_patch/patch.json"
+    },
+    "3.0.0.802810": {
+      "md5": "389b2d051839eb42e59859ff518dea0a",
+      "size": 2101748022,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_editor_3.0.3.0.0.802810_full_patch/patch.json"
+    },
+    "3.0.0.814574": {
+      "md5": "bacb54d713e088f4d22e5b6919ae8be2",
+      "size": 2101756568,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_editor_3.0.3.0.0.814574_full_patch/patch.json"
+    },
+    "3.0.0.814638": {
+      "md5": "9bf00a73882ecf08ea12e502f4707db6",
+      "size": 2082784850,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_3.0.3.0.0.814638_full_patch/patch.json"
+    },
+    "3.1.0.807589": {
+      "md5": "e7f78b82c8e675c0ab7f49c85f4987dc",
+      "size": 2129931080,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release2_20240924_3.1.3.1.0.807589_full_patch/patch.json"
+    },
+    "3.1.0.807651": {
+      "md5": "30e3a4537001b2ba8fc282e3c66862ca",
+      "size": 2148655051,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20240924_3.1.3.1.0.807651_full_patch/patch.json"
+    },
+    "3.1.0.820770": {
+      "md5": "d77d103adc553fec4899f288b3f634f1",
+      "size": 2218806241,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release2_20240924_3.1.3.1.0.820770_full_patch/patch.json"
+    },
+    "3.1.0.820830": {
+      "md5": "a6626ad5562db5f79dea366d1ad5d892",
+      "size": 2237901373,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20240924_3.1.3.1.0.820830_full_patch/patch.json"
+    },
+    "3.1.0.828533": {
+      "md5": "14c52f71e959282107228b49cc0ee988",
+      "size": 2218878936,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release2_20240924_3.1.3.1.0.828533_full_patch/patch.json"
+    },
+    "3.1.0.828593": {
+      "md5": "51d44968448afe63b0f4ad2a467a6309",
+      "size": 2238225057,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20240924_3.1.3.1.0.828593_full_patch/patch.json"
+    },
+    "3.1.0.853610": {
+      "md5": "734f569a2248854c8202659089d06fe0",
+      "size": 2229360719,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_3.1.3.1.0.853610_full_patch/patch.json"
+    },
+    "3.1.0.853676": {
+      "md5": "c50e7228b8e3a43547ed9ec9f255ce30",
+      "size": 2248391985,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_editor_3.1.3.1.0.853676_full_patch/patch.json"
+    },
+    "3.10.0.420447": {
+      "md5": "bb485f042f236831ce1faf8a67dc3afb",
+      "size": 5355256423,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_release2_20260805_3.10.3.10.0.420447_full_patch/patch.json"
+    },
+    "3.10.0.436581": {
+      "md5": "6232cd8d7a4479065e6a89c06da34df3",
+      "size": 5318576886,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_release2_20260805_3.10.3.10.0.436581_full_patch/patch.json"
+    },
+    "3.10.0.448891": {
+      "md5": "04c14c4dcdc456c6f060f21bb80c94a3",
+      "size": 5598000200,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_release2_20260805_3.10.3.10.0.448891_full_patch/patch.json"
+    },
+    "3.10.0.467018": {
+      "md5": "e434593f23df2b321721ee039f5026a9",
+      "size": 5597994029,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_mcs_3.10.3.10.0.467018_full_patch/patch.json"
+    },
+    "3.2.0.853729": {
+      "md5": "6b25d7393fae62eb55b16ee356efabd7",
+      "size": 2439283314,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release2_20241120_3.2.3.2.0.853729_full_patch/patch.json"
+    },
+    "3.2.0.853775": {
+      "md5": "74ee377d785fd820a52b28264f0528a9",
+      "size": 2491462011,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20241120_3.2.3.2.0.853775_full_patch/patch.json"
+    },
+    "3.2.0.868211": {
+      "md5": "926b88ead7167659ce346d7ac9f12438",
+      "size": 2520282881,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release2_20241120_3.2.3.2.0.868211_full_patch/patch.json"
+    },
+    "3.2.0.868267": {
+      "md5": "bca2731c3590d4e8c132d23bd9ae844b",
+      "size": 2572202228,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20241120_3.2.3.2.0.868267_full_patch/patch.json"
+    },
+    "3.2.0.877587": {
+      "md5": "4e2e494092ecbbcc25b95e569db135ec",
+      "size": 2527493960,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release2_20241120_3.2.3.2.0.877587_full_patch/patch.json"
+    },
+    "3.2.0.877635": {
+      "md5": "ee14ddfe7ab92f40b4c1ee1c9ca2b8b4",
+      "size": 2579312617,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20241120_3.2.3.2.0.877635_full_patch/patch.json"
+    },
+    "3.2.0.893402": {
+      "md5": "9aad3fdcf7abf678cbf24580a68c1033",
+      "size": 2579175465,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_editor_3.2.3.2.0.893402_full_patch/patch.json"
+    },
+    "3.2.0.893481": {
+      "md5": "25e6c57262f0d36e087c13a6981c94dc",
+      "size": 2527476424,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_3.2.3.2.0.893481_full_patch/patch.json"
+    },
+    "3.2.0.926293": {
+      "md5": "9a488565c7b9fd4a9b14306ff5362d8a",
+      "size": 1938593521,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_editor_3.2.3.2.0.926293_full_patch/patch.json"
+    },
+    "3.2.0.926334": {
+      "md5": "cb6806cabe4547ca3b34919facf890fc",
+      "size": 1924907763,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_3.2.3.2.0.926334_full_patch/patch.json"
+    },
+    "3.2.0.931341": {
+      "md5": "71fe27eb679f618446656766caa407bf",
+      "size": 1925226246,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_editor_3.2.3.2.0.931341_full_patch/patch.json"
+    },
+    "3.2.0.931388": {
+      "md5": "c46edc602e2ea29da98311ee47cadd5b",
+      "size": 1938948822,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_editor_3.2.3.2.0.931388_full_patch/patch.json"
+    },
+    "3.3.0.936654": {
+      "md5": "4c8d05da1e2686bd6ecae2017b68e620",
+      "size": 2167509963,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release2_20250114_3.3.3.3.0.936654_full_patch/patch.json"
+    },
+    "3.3.0.936693": {
+      "md5": "bbb6ae173c9dcb440b60834ccb795e80",
+      "size": 2181180650,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20250114_3.3.3.3.0.936693_full_patch/patch.json"
+    },
+    "3.3.0.941827": {
+      "md5": "6c5aa8c9bd6d99a474ced8c092d91bf6",
+      "size": 2228327986,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20250114_3.3.3.3.0.941827_full_patch/patch.json"
+    },
+    "3.3.0.941872": {
+      "md5": "e6f57a21119b1bec5fdd6ba47228c131",
+      "size": 2215128988,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release2_20250114_3.3.3.3.0.941872_full_patch/patch.json"
+    },
+    "3.3.0.943572": {
+      "md5": "aa47536ebf72bc5c2b991e1f8a3edd9f",
+      "size": 2221679424,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release2_20250114_3.3.3.3.0.943572_full_patch/patch.json"
+    },
+    "3.3.0.943615": {
+      "md5": "b78df46390081f7186f29eba64577185",
+      "size": 2235149544,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20250114_3.3.3.3.0.943615_full_patch/patch.json"
+    },
+    "3.3.0.946827": {
+      "md5": "8ec5ef66e3c0bc9714850dfc834dbca8",
+      "size": 2234889481,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.3.3.3.0.946827_full_patch/patch.json"
+    },
+    "3.3.0.946869": {
+      "md5": "4cbd8f5f2e3f497328933e4ff4d306dd",
+      "size": 2221716235,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_mcs_3.3.3.3.0.946869_full_patch/patch.json"
+    },
+    "3.3.0.949284": {
+      "md5": "dbd023ebb5f1096ab451963033b08667",
+      "size": 2234848271,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.3.3.3.0.949284_full_patch/patch.json"
+    },
+    "3.3.0.949327": {
+      "md5": "1712a919f4fe2935ab5fbabf6c227242",
+      "size": 2221689009,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_mcs_3.3.3.3.0.949327_full_patch/patch.json"
+    },
+    "3.3.0.958826": {
+      "md5": "a8a54da6e634efeebbfcde2834a45b91",
+      "size": 2235373328,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.3.3.3.0.958826_full_patch/patch.json"
+    },
+    "3.3.0.958951": {
+      "md5": "ad1138fe42eb742b099888313e907d45",
+      "size": 2221860774,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_mcs_3.3.3.3.0.958951_full_patch/patch.json"
+    },
+    "3.3.0.996113": {
+      "md5": "17dfe8d83f9bd19a92745e4061675f4d",
+      "size": 2235127005,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.3.3.3.0.996113_full_patch/patch.json"
+    },
+    "3.3.0.996155": {
+      "md5": "d85485716d947136e56d31730018c3d0",
+      "size": 2221836867,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_mcs_3.3.3.3.0.996155_full_patch/patch.json"
+    },
+    "3.4.0.16923": {
+      "md5": "8964cef9b7b714e7a696a4c74ba398ad",
+      "size": 2761626396,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20250402_3.4.3.4.0.16923_full_patch/patch.json"
+    },
+    "3.4.0.16967": {
+      "md5": "0e880b34e397a188bfd6e14a0693b9a8",
+      "size": 2742163123,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release2_20250402_3.4.3.4.0.16967_full_patch/patch.json"
+    },
+    "3.4.0.37566": {
+      "md5": "18f15bb3bd73b09b7aa262036c9edad7",
+      "size": 2823753380,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.4.3.4.0.37566_full_patch/patch.json"
+    },
+    "3.4.0.37610": {
+      "md5": "cce3a196d1ac8489df26536d2aae71cf",
+      "size": 2804383919,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_mcs_3.4.3.4.0.37610_full_patch/patch.json"
+    },
+    "3.4.0.47101": {
+      "md5": "0e183a3a7231c1c73cb7bb00bd6eefbc",
+      "size": 2804482451,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_mcs_3.4.3.4.0.47101_full_patch/patch.json"
+    },
+    "3.4.0.47155": {
+      "md5": "ec37a884d8c068db28e2d2c483fcbd78",
+      "size": 2823964203,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.4.3.4.0.47155_full_patch/patch.json"
+    },
+    "3.4.0.62661": {
+      "md5": "5abf72ede6b310238eb1fbe7bed4041c",
+      "size": 2823916727,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.4.3.4.0.62661_full_patch/patch.json"
+    },
+    "3.4.0.62714": {
+      "md5": "9458383d28214504c1881c024c70f556",
+      "size": 2804421657,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_mcs_3.4.3.4.0.62714_full_patch/patch.json"
+    },
+    "3.4.0.8229": {
+      "md5": "3d60306c1c895e845e709608797bb5a7",
+      "size": 2762718208,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20250402_3.4.3.4.0.8229_full_patch/patch.json"
+    },
+    "3.4.0.8271": {
+      "md5": "a3e44bf64bd125d759d42585c1baa9cb",
+      "size": 2743208859,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release2_20250402_3.4.3.4.0.8271_full_patch/patch.json"
+    },
+    "3.4.0.993459": {
+      "md5": "fb9cf775c8f96a654a3e329072610476",
+      "size": 2679680581,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20250402_3.4.3.4.0.993459_full_patch/patch.json"
+    },
+    "3.4.0.993500": {
+      "md5": "f0f6d8c63a7dc6b05e0d36cb084a8692",
+      "size": 2660089644,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release2_20250402_3.4.3.4.0.993500_full_patch/patch.json"
+    },
+    "3.5.0.71366": {
+      "md5": "0f236436a87f6c255a86eda7ca8e5237",
+      "size": 3423949278,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release2_20250703_3.5.3.5.0.71366_full_patch/patch.json"
+    },
+    "3.5.0.71410": {
+      "md5": "a70e9c366a826d3eb97975d67e398fd0",
+      "size": 3473846743,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20250703_3.5.3.5.0.71410_full_patch/patch.json"
+    },
+    "3.5.0.86915": {
+      "md5": "74e2ffdfc4175045a743239051fd18d5",
+      "size": 3107452072,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20250703_3.5.3.5.0.86915_full_patch/patch.json"
+    },
+    "3.5.0.86969": {
+      "md5": "5e86bd3dfd9db29df8a7f5eca912103a",
+      "size": 3088135179,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_release2_20250703_3.5.3.5.0.86969_full_patch/patch.json"
+    },
+    "3.5.0.97931": {
+      "md5": "52045f575aeab8d6052d79007caff7f8",
+      "size": 3118799415,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.5.3.5.0.97931_full_patch/patch.json"
+    },
+    "3.5.0.97975": {
+      "md5": "9174a342a18847eff6d0e1a99327e428",
+      "size": 3099321339,
+      "url": "https://g79.gdl.netease.com/Win32.Netease.OGL.No.Launch.Release.netease_mcs_3.5.3.5.0.97975_full_patch/patch.json"
+    },
+    "3.6.0.129998": {
+      "md5": "f7dbbebaa950f926152ca46a9555bfb6",
+      "size": 3232371564,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20251009_3.6.3.6.0.129998_full_patch/patch.json"
+    },
+    "3.6.0.152569": {
+      "md5": "b3ce2cb97905990167e8aa0fe61bb8e6",
+      "size": 3338264858,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.6.3.6.0.152569_full_patch/patch.json"
+    },
+    "3.6.0.159311": {
+      "md5": "bae066b125e05c14e151a21a5e74c55e",
+      "size": 3338102260,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.6.3.6.0.159311_full_patch/patch.json"
+    },
+    "3.7.0.190504": {
+      "md5": "acffd43c8b439ec87194f82fb9ce08e0",
+      "size": 3897623416,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20251203_3.7.3.7.0.190504_full_patch/patch.json"
+    },
+    "3.7.0.201816": {
+      "md5": "34e3170e15a48c649d9d81ef4a886289",
+      "size": 4288312274,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20251203_3.7.3.7.0.201816_full_patch/patch.json"
+    },
+    "3.7.0.214546": {
+      "md5": "fa1fc7f2871b9f47ac16a599547854b3",
+      "size": 4370628183,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.7.3.7.0.214546_full_patch/patch.json"
+    },
+    "3.7.0.214592": {
+      "md5": "ef0dc715d6663eb679b57e9b24e75a12",
+      "size": 4752786191,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_mcs_3.7.3.7.0.214592_full_patch/patch.json"
+    },
+    "3.7.0.222545": {
+      "md5": "c365b67a43cfbac7a120075d29ec5c8a",
+      "size": 4371995535,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.7.3.7.0.222545_full_patch/patch.json"
+    },
+    "3.7.0.222593": {
+      "md5": "788e6b24246def7589d39e3d3cd0b0c8",
+      "size": 4754301507,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_mcs_3.7.3.7.0.222593_full_patch/patch.json"
+    },
+    "3.7.0.258953": {
+      "md5": "0d3f0d21a63428bcaa8e142342580ee9",
+      "size": 4754266806,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_mcs_3.7.3.7.0.258953_full_patch/patch.json"
+    },
+    "3.7.0.261178": {
+      "md5": "aae89d078e6b097e3e844aaed6ee42d1",
+      "size": 4372042138,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.7.3.7.0.261178_full_patch/patch.json"
+    },
+    "3.7.0.291651": {
+      "md5": "b68aa075df35f7e6973a85178dc8f597",
+      "size": 4371996513,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.7.3.7.0.291651_full_patch/patch.json"
+    },
+    "3.7.0.292435": {
+      "md5": "7938efffba0f1aefd4fb00b3d434c0c8",
+      "size": 4752952612,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_mcs_3.7.3.7.0.292435_full_patch/patch.json"
+    },
+    "3.8.0.268434": {
+      "md5": "ccc1cec8c411258a75dc45001976d482",
+      "size": 6314759330,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20260303_3.8.3.8.0.268434_full_patch/patch.json"
+    },
+    "3.8.0.268463": {
+      "md5": "0e976dc1c8dae97691f1a96d41c71990",
+      "size": 6769126631,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_release2_20260303_3.8.3.8.0.268463_full_patch/patch.json"
+    },
+    "3.8.0.274326": {
+      "md5": "9dfd5575028ed22bd832a7b971baf313",
+      "size": 6331712112,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_release2_20260303_3.8.3.8.0.274326_full_patch/patch.json"
+    },
+    "3.8.0.274351": {
+      "md5": "cd23e164cdc1573769572c84dee4cb84",
+      "size": 6786339511,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_release2_20260303_3.8.3.8.0.274351_full_patch/patch.json"
+    },
+    "3.8.0.286478": {
+      "md5": "d5f4b71f50a3372015c8163b7fa01f6e",
+      "size": 6641392750,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.8.3.8.0.286478_full_patch/patch.json"
+    },
+    "3.8.0.286546": {
+      "md5": "12dcb953f134d289a7d1ed3a137cda28",
+      "size": 7095699309,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_mcs_3.8.3.8.0.286546_full_patch/patch.json"
+    },
+    "3.8.0.291644": {
+      "md5": "4171a91222f8333d494dc7a288fca90e",
+      "size": 6641296505,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.8.3.8.0.291644_full_patch/patch.json"
+    },
+    "3.8.0.292301": {
+      "md5": "acef29a118bb84dff512437087a91f2c",
+      "size": 7094780200,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_mcs_3.8.3.8.0.292301_full_patch/patch.json"
+    },
+    "3.8.0.313229": {
+      "md5": "f965befeb3c7a0145d48e6016924c692",
+      "size": 6675947495,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.OGL.No.Launch.Release.netease_mcs_3.8_0519.3.8.0.313229_full_patch/patch.json"
+    },
+    "3.8.0.313307": {
+      "md5": "8c8c7ccbe809fa3536bfcb0d14a42136",
+      "size": 7130294330,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_mcs_3.8_0519.3.8.0.313307_full_patch/patch.json"
+    },
+    "3.9.0.341685": {
+      "md5": "06beae66d3888eef4c5ed74f0f6fcf80",
+      "size": 9365437277,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_release2_20260521_3.9.3.9.0.341685_full_patch/patch.json"
+    },
+    "3.9.0.350466": {
+      "md5": "53b618cfc06d4b7887977696ccf7d454",
+      "size": 9766827130,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_release2_20260521_3.9.3.9.0.350466_full_patch/patch.json"
+    },
+    "3.9.0.364397": {
+      "md5": "8a34ac901b044c33a38d628cb7d6f54b",
+      "size": 8893566725,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_release2_20260521_3.9.3.9.0.364397_full_patch/patch.json"
+    },
+    "3.9.0.373757": {
+      "md5": "063c9df82eaff8765263f453138343de",
+      "size": 4175712375,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_mcs_3.9.3.9.0.373757_full_patch/patch.json"
+    },
+    "3.9.0.401155": {
+      "md5": "02366154f72ef6a6553dc0576059a423",
+      "size": 4174072359,
+      "url": "https://g79.gdl.netease.com/Win64.Netease.Haldra.Release.netease_mcs_3.9.3.9.0.401155_full_patch/patch.json"
+    },
+    "PCLauncher": {
+      "md5": "3d418cd09bf6f207c463e9ef2e9b3bac",
+      "size": 2174725049,
+      "url": "https://g79.gdl.netease.com/mcstudio_release2_20250402_3.4.Win32.Netease.r20.OGL.Publish_3.4.5.273310_full_patch/patch.json"
+    },
+    "PCLauncher_x64": {
+      "md5": "2097b39f08472e760931cb7b34830fa9",
+      "size": 6530368842,
+      "url": "https://g79.gdl.netease.com/mcstudio_release2_20260805_3.10.Win64.Netease.Haldra.Launch.Publish_3.10.5.301511_full_patch/patch.json"
+    }
+  },
+  "stable": "3.4.0.62714",
+  "stable_haldra_x64": "3.9.0.401155",
+  "stable_new": "3.5.0.97975",
+  "stable_new_haldra_x64": "3.10.0.467018",
+  "stable_new_x64": "3.8.0.291644",
+  "stable_x64": "3.8.0.313229",
+  "test": "1.23.0.138250"
+}
